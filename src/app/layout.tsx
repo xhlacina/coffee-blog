@@ -7,6 +7,23 @@ import {
 import { TabsNavBar } from "@components/TabsNavBar";
 import styles from "@styles/shared.module.css";
 import "./globals.css";
+import localFont from "next/font/local";
+
+const roboto = localFont({
+  src: [
+    { path: "../fonts/Roboto-Regular.ttf", weight: "400" },
+    { path: "../fonts/Roboto-Bold.ttf", weight: "700" },
+  ],
+  variable: "--font-roboto",
+});
+
+const robotoWide = localFont({
+  src: [
+    { path: "../fonts/Roboto-RegularWide.ttf", weight: "400" },
+    { path: "../fonts/Roboto-BoldWide.ttf", weight: "700" },
+  ],
+  variable: "--font-roboto-wide",
+});
 
 export const metadata: Metadata = {
   title: "Coffee Blog",
@@ -23,7 +40,7 @@ export default function RootLayout({
       <head>
         <ColorSchemeScript />
       </head>
-      <body>
+      <body className={`${roboto.variable} ${robotoWide.variable}`}>
         <MantineProvider>
           <TabsNavBar />
           <main className={styles.pageContent}>{children}</main>

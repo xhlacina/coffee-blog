@@ -1,12 +1,15 @@
-import { Container, Title, Text } from "@mantine/core";
+import { Title, Text } from "@mantine/core";
+import Section from "@/components/Section";
 
 export default function Home() {
   return (
-    <Container size="md" py="xl">
-      <Title>Welcome to Coffee Blog</Title>
-      <Text mt="md" c="dimmed">
-        Your go-to place for coffee content.
-      </Text>
-    </Container>
+    <>
+      <Section>
+        <Title>Welcome to Coffee Blog</Title>
+        <Text mt="md" c="dimmed">
+          Your go-to place for coffee content.
+        </Text>
+      </Section>
+    </>
   );
 }
