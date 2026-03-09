@@ -1,4 +1,4 @@
-@import "@mantine/core/styles.css";
+@import "@mantine/core/styles.css" layer(mantine);
 
 /* Color */
 :root {
@@ -11,6 +11,10 @@
 
 /* Sizes */
 :root {
+  --h0-font-size: 80px;
+  --h0-letter-spacing: -0.9px;
+  --h0-line-height: 80px;
+  --h0-margin-bottom: 40px;
   --h1-font-size: 70px;
   --h1-letter-spacing: -0.7px;
   --h1-line-height: 70px;
