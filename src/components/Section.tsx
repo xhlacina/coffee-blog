@@ -1,5 +1,5 @@
 import { Box } from "@mantine/core";
-import styles from "@styles/shared.module.css";
+import styles from "@/styles/shared.module.css";
 
 interface SectionProps {
   children: React.ReactNode;

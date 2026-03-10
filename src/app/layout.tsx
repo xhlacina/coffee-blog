@@ -4,8 +4,8 @@ import {
   MantineProvider,
   mantineHtmlProps,
 } from "@mantine/core";
-import { TabsNavBar } from "@components/TabsNavBar";
-import styles from "@styles/shared.module.css";
+import { TabsNavBar } from "@/components/TabsNavBar";
+import styles from "@/styles/shared.module.css";
 import "./globals.css";
 import localFont from "next/font/local";
 
@@ -42,8 +42,10 @@ export default function RootLayout({
       </head>
       <body className={`${roboto.variable} ${robotoWide.variable}`}>
         <MantineProvider>
-          <TabsNavBar />
-          <main className={styles.pageContent}>{children}</main>
+          <div className={styles.pageGrid}>
+            <TabsNavBar />
+            {children}
+          </div>
         </MantineProvider>
       </body>
     </html>
