@@ -33,19 +33,11 @@
   letter-spacing: normal;
 }
 
-.pageGrid {
+.navbar {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
-  column-gap: 20px;
-  padding: 0 30px;
-}
 
-.navbar {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: subgrid;
-  align-items: center;
-  padding: 20px 0;
+  margin: 20px 30px 100px;
 
   &navbar_text {
     font-size: var(--h3-font-size);
@@ -53,11 +45,12 @@
 }
 
 .section {
-  grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: subgrid;
+  grid-template-columns: repeat(12, 1fr);
+  column-gap: 20px;
   grid-template-rows: 2fr 1fr;
   padding: 20px;
+  margin: 0 10px;
   border-radius: 15px;
   background-color: var(--surface);
 }
